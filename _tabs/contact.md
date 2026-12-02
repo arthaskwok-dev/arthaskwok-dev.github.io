@@ -2,7 +2,7 @@
 # 這是側邊欄顯示的名稱
 title: Contact
 icon: fas fa-envelope-open-text
-order: 4
+order: 6
 ---
 
 ## 🤝 專案諮詢與合作
